@@ -5,16 +5,16 @@ PROFILE="${2:-}"
 
 if [[ $# -gt 2 ]]; then
   echo "Too many arguments"
-  echo "Usage: fortress [opencode|claude|codex|cmd] [profile]"
+  echo "Usage: fortress [opencode|claude|codex|pi|cmd] [profile]"
   exit 1
 fi
 
 case "$AGENT" in
-  opencode|claude|codex|cmd)
+  opencode|claude|codex|pi|cmd)
     ;;
   *)
     echo "Unknown agent: $AGENT"
-    echo "Usage: fortress [opencode|claude|codex|cmd] [profile]"
+    echo "Usage: fortress [opencode|claude|codex|pi|cmd] [profile]"
     exit 1
     ;;
 esac

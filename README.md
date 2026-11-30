@@ -1,6 +1,6 @@
 # 🏰 fortress 🏰
 
-A hardened Docker container for running AI coding agents ([OpenCode](https://opencode.ai), [Claude Code](https://claude.ai), and [Codex](https://developers.openai.com/codex)) in isolation.
+A hardened Docker container for running AI coding agents ([OpenCode](https://opencode.ai), [Claude Code](https://claude.ai), [Codex](https://developers.openai.com/codex), and [Pi](https://pi.dev)) in isolation.
 
 ## Security features
 
@@ -21,6 +21,7 @@ A hardened Docker container for running AI coding agents ([OpenCode](https://ope
 ./src/build.sh --agent claude
 ./src/build.sh --agent opencode
 ./src/build.sh --agent codex
+./src/build.sh --agent pi
 
 # build named profiles
 ./src/build.sh --agent opencode --profile ocprofile
@@ -42,6 +43,9 @@ fortress claude
 
 # run with codex
 fortress codex
+
+# run with pi
+fortress pi
 
 # run an agent from a named profile
 fortress opencode ocprofile

@@ -7,9 +7,9 @@ usage() {
     echo "Usage: build.sh [OPTIONS]"
     echo ""
     echo "Options:"
-    echo "  --agent <opencode|claude|codex|all>  Agent(s) to install (default: all)"
-    echo "  --profile <name>                     Named image profile (default: fortress:latest)"
-    echo "  -h, --help                           Show this help"
+    echo "  --agent <opencode|claude|codex|pi|all>  Agent(s) to install (default: all)"
+    echo "  --profile <name>                        Named image profile (default: fortress:latest)"
+    echo "  -h, --help                              Show this help"
     exit "${1:-0}"
 }
 
@@ -28,16 +28,19 @@ do_build() {
 
     case "$agent" in
         opencode)
-            build_args+=(--build-arg INSTALL_OPENCODE=true --build-arg INSTALL_CLAUDE=false --build-arg INSTALL_CODEX=false)
+            build_args+=(--build-arg INSTALL_OPENCODE=true --build-arg INSTALL_CLAUDE=false --build-arg INSTALL_CODEX=false --build-arg INSTALL_PI=false)
             ;;
         claude)
-            build_args+=(--build-arg INSTALL_OPENCODE=false --build-arg INSTALL_CLAUDE=true --build-arg INSTALL_CODEX=false)
+            build_args+=(--build-arg INSTALL_OPENCODE=false --build-arg INSTALL_CLAUDE=true --build-arg INSTALL_CODEX=false --build-arg INSTALL_PI=false)
             ;;
         codex)
-            build_args+=(--build-arg INSTALL_OPENCODE=false --build-arg INSTALL_CLAUDE=false --build-arg INSTALL_CODEX=true)
+            build_args+=(--build-arg INSTALL_OPENCODE=false --build-arg INSTALL_CLAUDE=false --build-arg INSTALL_CODEX=true --build-arg INSTALL_PI=false)
+            ;;
+        pi)
+            build_args+=(--build-arg INSTALL_OPENCODE=false --build-arg INSTALL_CLAUDE=false --build-arg INSTALL_CODEX=false --build-arg INSTALL_PI=true)
             ;;
         all)
-            build_args+=(--build-arg INSTALL_OPENCODE=true --build-arg INSTALL_CLAUDE=true --build-arg INSTALL_CODEX=true)
+            build_args+=(--build-arg INSTALL_OPENCODE=true --build-arg INSTALL_CLAUDE=true --build-arg INSTALL_CODEX=true --build-arg INSTALL_PI=true)
             ;;
     esac
 
@@ -78,9 +81,9 @@ while [[ $# -gt 0 ]]; do
 done
 
 case "$AGENT" in
-    opencode|claude|codex|all) ;;
+    opencode|claude|codex|pi|all) ;;
     *)
-        echo "Invalid agent: $AGENT (must be opencode, claude, codex, or all)"
+        echo "Invalid agent: $AGENT (must be opencode, claude, codex, pi, or all)"
         exit 1
         ;;
 esac

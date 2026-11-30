@@ -1,0 +1,9 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+
+  "defaultProvider": "local",
+  "defaultModel": "atlas",
+  "defaultThinkingLevel": "xhigh",
+
+  "enableAnalytics": false
+}
