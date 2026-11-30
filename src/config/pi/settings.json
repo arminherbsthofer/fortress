@@ -5,5 +5,6 @@
   "defaultModel": "atlas",
   "defaultThinkingLevel": "xhigh",
 
-  "enableAnalytics": false
+  "enableAnalytics": false,
+  "sessionShareDestination": "radius"
 }

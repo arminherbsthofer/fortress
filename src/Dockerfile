@@ -21,6 +21,7 @@ RUN apt-get update && \
         unzip \
         git \
         ripgrep \
+        fd-find \
         vim \
         poppler-utils \
         python3 \
