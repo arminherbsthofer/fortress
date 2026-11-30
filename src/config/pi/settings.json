@@ -5,6 +5,10 @@
   "defaultModel": "atlas",
   "defaultThinkingLevel": "xhigh",
 
+  "theme": "fortress",
+  "quietStartup": true,
+  "editorPaddingX": 2,
+
   "enableAnalytics": false,
   "sessionShareDestination": "radius"
 }
