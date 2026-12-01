@@ -1,7 +1,7 @@
 import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 
 export default function (pi: ExtensionAPI) {
-  const baseUrl = process.env.OLLAMA_BASE_URL;
+  const baseUrl = process.env.LOCAL_BASE_URL;
   if (!baseUrl) return;
 
   pi.registerProvider("local", {
