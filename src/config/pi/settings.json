@@ -5,8 +5,8 @@
   "defaultModel": "atlas",
   "defaultThinkingLevel": "xhigh",
 
-  "theme": "dark",
-  "quietStartup": true,
+  "theme": "owl",
+  "quietStartup": false,
   "editorPaddingX": 2,
 
   "enableAnalytics": false,
