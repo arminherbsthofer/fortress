@@ -19,7 +19,7 @@
       "models": {
         "atlas": {
           "name": "Atlas",
-          "limit": { "context": 262144, "output": 32000 },
+          "limit": { "context": 512000, "output": 65536 },
           "modalities": {"input": ["text", "image"]}
         } 
       }

@@ -18,8 +18,8 @@ export default function (pi: ExtensionAPI) {
         thinkingLevelMap: { off: "none", xhigh: "xhigh" },
         input: ["text", "image"],
         cost: { input: 0, output: 0, cacheRead: 0, cacheWrite: 0 },
-        contextWindow: 262144,
-        maxTokens: 32000,
+        contextWindow: 512000,
+        maxTokens: 65536,
       },
     ],
   });

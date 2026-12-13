@@ -20,6 +20,7 @@ RUN apt-get update && \
         gzip \
         unzip \
         git \
+        nmap \
         ripgrep \
         fd-find \
         vim \
